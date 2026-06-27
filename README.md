@@ -8,10 +8,10 @@ It is a mobile application that uses react native and expo go. It displays posts
 - Post Detail Screen: The post detail screen shows the user avatar , user id , full content and a list of comments with the avatar and commenter name.
 
 ## How to run it
-git clone https://github.com/melsayed7507-oss/social-app.git
-cd social-app
-npm install
-npx expo start
+- git clone https://github.com/melsayed7507-oss/social-app.git
+- cd social-app
+- npm install
+- npx expo start
 
 ## Tech used
 - React Native
